@@ -1960,6 +1960,11 @@ textarea:focus-visible {
   .footer-grid {
     grid-template-columns: 1fr;
   }
+
+  #searchToggleBtn, .acc-btn{
+    display: none;
+  }
+
   .hero-meta-strip {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 0.75rem;
