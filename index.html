@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WalkHaven — Hiking Boots, Sneakers, Corporate &amp; Outdoor Footwear</title>
+    <meta
+      name="description"
+      content="WalkHaven crafts comfortable hiking boots, breathable knit sneakers, cushioned corporate shoes, and outdoor footwear engineered for all-day endurance."
+    />
+    <meta property="og:title" content="WalkHaven — Hiking Boots, Sneakers, Corporate &amp; Outdoor Footwear" />
+    <meta
+      property="og:description"
+      content="WalkHaven crafts comfortable hiking boots, breathable knit sneakers, cushioned corporate shoes, and outdoor footwear engineered for all-day endurance."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark">WalkHaven</a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html" class="nav-link active">Home</a>
+          <a href="shop.html" class="nav-link">Shop</a>
+          <a href="about.html" class="nav-link">About Us</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" id="searchToggleBtn" class="icon-btn" aria-label="Search footwear">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+
+          <button type="button" class="icon-btn" data-open-account aria-label="Manage account">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span class="header-account-label" data-account-label>Account</span>
+          </button>
+
+          <button type="button" class="icon-btn cart-btn" data-open-cart aria-label="Open shopping bag">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="cart-count" data-cart-count>0</span>
+          </button>
+
+          <button
+            type="button"
+            id="hamburgerBtn"
+            class="hamburger-btn"
+            aria-label="Toggle mobile navigation"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Search Bar Dropdown -->
+      <div id="searchBarPanel" class="search-bar-panel">
+        <div class="container">
+          <form id="globalSearchForm" class="search-bar-form">
+            <label for="globalSearchInput" class="sr-only">Search WalkHaven footwear</label>
+            <input
+              id="globalSearchInput"
+              type="search"
+              class="search-input"
+              placeholder="Search hiking boots, knit sneakers, corporate derbies, trail shoes..."
+            />
+            <button type="submit" class="btn btn-primary btn-sm">Search</button>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Menu -->
+    <div id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+      <div class="mobile-nav-list">
+        <a href="index.html" class="mobile-nav-link active">Home</a>
+        <a href="shop.html" class="mobile-nav-link">Shop</a>
+        <a href="about.html" class="mobile-nav-link">About Us</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+        <a href="cart.html" class="mobile-nav-link">Shopping Bag</a>
+        <a href="checkout.html" class="mobile-nav-link">Checkout</a>
+      </div>
+      <div class="mobile-nav-actions">
+        <button type="button" class="btn btn-secondary btn-sm" data-open-account>Account</button>
+        <button type="button" class="btn btn-primary btn-sm" data-open-cart>View Bag</button>
+      </div>
+    </div>
+
+    <main>
+      <!-- 1. Hero Section -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="hero-kicker">Anatomical Comfort Footwear</div>
+            <h1 class="hero-title">Engineered for Comfort and workday.</h1>
+            <p class="hero-desc">
+              WalkHaven pairs full-grain weatherproof leather, breathable 3D merino knit, and self-molding cork-latex footbeds across hiking boots, everyday sneakers, corporate shoes, and outdoor footwear.
+            </p>
+            <div class="hero-actions">
+              <a href="shop.html" class="btn btn-primary">Explore Collection</a>
+              <a href="about.html" class="text-link">Our Craftsmanship</a>
+            </div>
+            <div class="hero-meta-strip">
+              <div>
+                <div class="hero-stat-val tabular-nums">60 Days</div>
+                <div class="hero-stat-label">Wear-Anywhere Trial</div>
+              </div>
+              <div>
+                <div class="hero-stat-val tabular-nums">4.9 / 5</div>
+                <div class="hero-stat-label">Verified Fit Rating</div>
+              </div>
+              <div>
+                <div class="hero-stat-val tabular-nums">Free $200+</div>
+                <div class="hero-stat-label">Express Shipping</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <img
+              src="images/hero_walkhaven_1796205875407.jpg"
+              alt="WalkHaven collection featuring an olive leather hiking boot, stone knit sneaker, and espresso calfskin corporate derby on travertine plinths"
+              referrerPolicy="no-referrer"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Shop by Category -->
+      <section class="section section-stone">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">Disciplines</div>
+              <h2 class="section-title">Shop by Category</h2>
+              <p class="section-subtitle">Four purpose-built footwear lines sharing one ergonomic footbed architecture.</p>
+            </div>
+            <a href="shop.html" class="text-link">View All Styles</a>
+          </div>
+          <div id="homeCategoryGrid" class="category-grid"></div>
+        </div>
+      </section>
+
+      <!-- 3. Featured Products -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">Signature Models</div>
+              <h2 class="section-title">Featured Footwear</h2>
+              <p class="section-subtitle">Our benchmark silhouette from each collection, balanced for arch support and weather resilience.</p>
+            </div>
+            <a href="shop.html" class="text-link">Shop Full Catalog</a>
+          </div>
+          <div id="homeFeaturedGrid" class="product-grid"></div>
+        </div>
+      </section>
+
+      <!-- 4. New Arrivals -->
+      <section class="section section-surface">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">Autumn / Winter Release</div>
+              <h2 class="section-title">New Arrivals</h2>
+              <p class="section-subtitle">Fresh colorways and updated Vibram and nitrogen-foam tooling just landed in studio.</p>
+            </div>
+            <a href="shop.html" class="text-link">Browse New Releases</a>
+          </div>
+          <div id="homeNewArrivalsGrid" class="product-grid product-grid-3"></div>
+        </div>
+      </section>
+
+      <!-- 5. Best Sellers -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">Most Loved</div>
+              <h2 class="section-title">Best Sellers</h2>
+              <p class="section-subtitle">Consistently top-rated pairs trusted for 10-hour commutes, multi-day treks, and daily mileage.</p>
+            </div>
+            <a href="shop.html" class="text-link">See Top Rated</a>
+          </div>
+          <div id="homeBestSellersGrid" class="product-grid product-grid-3"></div>
+        </div>
+      </section>
+
+      <!-- 6. Why Shop With Us -->
+      <section class="section section-stone">
+        <div class="container split-feature">
+          <div class="split-media reveal">
+            <img
+              src="images/craftsmanship_atelier_1796205877484.jpg"
+              alt="WalkHaven master cobbler inspecting hand-stitched full-grain leather upper and natural cork-latex footbed"
+              loading="lazy"
+              referrerPolicy="no-referrer"
+            />
+          </div>
+
+          <div style="display:flex;flex-direction:column;justify-content:center;">
+            <div class="section-kicker">Why Shop With Us</div>
+            <h2 class="section-title">Built from the footbed up, guaranteed for 60 days.</h2>
+            <p class="section-subtitle">
+              Most shoes force your foot to adapt to flat cardboard lasting boards. Every WalkHaven pair begins with an orthopedic cork-foam cradle before the upper is ever stitched.
+            </p>
+
+            <div class="pillars-list">
+              <div class="pillar-item">
+                <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                <h3 class="pillar-title">60-Day Wear Trial</h3>
+                <p class="pillar-desc">Test your pair on real sidewalks, office floors, or trails. Free exchanges and full refunds if the fit isn't effortless.</p>
+              </div>
+
+              <div class="pillar-item">
+                <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M8 12l2.5 2.5L16 9"></path>
+                </svg>
+                <h3 class="pillar-title">Anatomical Cork-Foam</h3>
+                <p class="pillar-desc">Contoured natural cork and dual-density rebound foam mold to your exact arch profile within 48 hours of wear.</p>
+              </div>
+
+              <div class="pillar-item">
+                <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="1" y="3" width="15" height="13"></rect>
+                  <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                  <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                  <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                </svg>
+                <h3 class="pillar-title">Free Shipping Over $200</h3>
+                <p class="pillar-desc">Orders dispatch within 24 business hours with carbon-neutral delivery and prepaid size-swap labels.</p>
+              </div>
+
+              <div class="pillar-item">
+                <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+                <h3 class="pillar-title">Resole &amp; Repair Ready</h3>
+                <p class="pillar-desc">Stitched welts and LWG Gold-rated full-grain hides mean your boots and derbies can be resoled for years of service.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Promotional Banner -->
+      <section class="section">
+        <div class="container">
+          <div class="promo-banner reveal">
+            <div>
+              <div class="promo-kicker">First Order Member Privilege</div>
+              <h2 class="promo-title">Take 15% off your first pair with code HAVEN15.</h2>
+              <p class="promo-desc">
+                Valid across all hiking boots, everyday knit sneakers, corporate derbies, and outdoor trail footwear — plus complimentary ground shipping on orders over $200.
+              </p>
+            </div>
+            <div class="promo-actions">
+              <button type="button" id="copyPromoCodeBtn" class="promo-code-btn">Copy Code: HAVEN15</button>
+              <a href="shop.html" class="btn btn-light">Shop Now</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Customer Testimonials -->
+      <section class="section section-surface">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">Verified Wearers</div>
+              <h2 class="section-title">Customer Testimonials</h2>
+              <p class="section-subtitle">Real wearers sharing how WalkHaven performs across long commutes and mountain mileage.</p>
+            </div>
+          </div>
+
+          <div class="testimonials-grid">
+            <article class="testimonial-card reveal">
+              <div>
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="testimonial-quote">
+                  "Before the Sovereign Comfort Derby, standing through 10-hour trade shows left my heels throbbing by 3 PM. I walked 14,000 steps in Chicago last week with zero arch soreness."
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <div class="testimonial-name">Marcus Vance</div>
+                <div class="testimonial-meta">Principal Architect · Seattle · Sovereign Comfort Derby</div>
+              </div>
+            </article>
+
+            <article class="testimonial-card reveal">
+              <div>
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="testimonial-quote">
+                  "Other leather hiking boots took me three painful weeks to break in. I wore the Ridgecrest Alpine Boot straight out of the box on a 19 km wet ridge hike with dry socks and zero blisters."
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <div class="testimonial-name">Elena Rostova</div>
+                <div class="testimonial-meta">Field Botanist · Vancouver · Ridgecrest Alpine Boot</div>
+              </div>
+            </article>
+
+            <article class="testimonial-card reveal">
+              <div>
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="testimonial-quote">
+                  "I replaced three bulky travel sneakers with one pair of CloudStride Knits. They pack flat, breathe in humid weather, and handle 10-mile museum days without feeling mushy."
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <div class="testimonial-name">David Okafor</div>
+                <div class="testimonial-meta">Product Director · Austin · CloudStride Knit Sneaker</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">WalkHaven</div>
+            <p class="footer-desc">
+              Thoughtfully engineered hiking boots, breathable sneakers, corporate shoes, and outdoor footwear crafted for effortless mileage.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Shop</h3>
+            <ul class="footer-links">
+              <li><a href="shop.html?category=Hiking%20Boots">Hiking Boots</a></li>
+              <li><a href="shop.html?category=Sneakers">Sneakers</a></li>
+              <li><a href="shop.html?category=Corporate%20Shoes">Corporate Shoes</a></li>
+              <li><a href="shop.html?category=Outdoor%20Footwear">Outdoor Footwear</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Company</h3>
+            <ul class="footer-links">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact &amp; Fit Help</a></li>
+              <li><a href="cart.html">Shopping Bag</a></li>
+              <li><a href="checkout.html">Secure Checkout</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">First Access</h3>
+            <p style="font-size:13px;color:var(--text-secondary);">Receive seasonal small-batch releases and 15% off your first order.</p>
+            <form id="footerNewsletterForm" class="newsletter-form">
+              <label for="footerEmail" class="sr-only">Email address</label>
+              <input id="footerEmail" type="email" class="form-input" required placeholder="you@example.com" />
+              <button type="submit" class="btn btn-primary btn-sm">Join</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 WalkHaven Footwear Co. All rights reserved.</span>
+          <span>60-Day Wear Trial · Free Exchanges · Secure Checkout</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
